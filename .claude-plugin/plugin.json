@@ -1,0 +1,14 @@
+{
+  "name": "indesign-pasteboard-mcp",
+  "displayName": "InDesign Pasteboard Cleanup",
+  "version": "1.0.0",
+  "description": "Lists the objects on the pasteboard of an InDesign document and saves a copy without the ones you choose. The original file is not changed. Windows, InDesign must be running.",
+  "author": {
+    "name": "Linguist Coder",
+    "url": "https://www.linguist-coder.com/"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/linguist-coder/indesign-pasteboard-mcp",
+  "repository": "https://github.com/linguist-coder/indesign-pasteboard-mcp",
+  "keywords": ["indesign", "dtp", "pasteboard", "cleanup", "mcp"]
+}
